@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **React.js, Tailwind CSS & Data Visualization**
 - 👨‍💻 My portfolio: [GitHub](https://github.com/anuja632)
-- 📫 How to reach me: **poojaumesh08@gmail.com**
+- 📫 How to reach me: **abianu632@gmail.com**
 
 ---
 
