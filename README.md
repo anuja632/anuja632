@@ -17,7 +17,6 @@
 
 - 💼 Full Stack Developer with experience in website development and frontend implementation.
 - 🎨 Interested in creating responsive, accessible, and visually engaging web interfaces.
-- 🌱 Currently learning Python through training at RTech Solution Pvt. Ltd.
 - 🎓 M.Sc. Mathematics.
 - 📍 Perambalur, Tamil Nadu, India.
 - 🔎 Open to new opportunities in web development.
